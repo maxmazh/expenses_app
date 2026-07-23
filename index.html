@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расходы</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+
+        <h1>Приложение для учета расходов</h1>
+        <input class="js_expenses_input expenses_input" placeholder="руб." type="number">
+        <button class="js_expenses_button expenses_button">Добавить</button>
+        <select class="js_category_input category_input">
+            <option hidden="" disabled="" selected="" value="Категория">Выберите категорию</option>
+            <option value="продукты">Продукты</option>
+            <option value="кафе">Кафе и рестораны</option>
+            <option value="квартира">Квартира</option>
+            <option value="авто">Авто</option>
+        </select>
+
+        <div class="row">
+            <div class="col">
+                <p class="limit2">Лимит: <span class="js_limit limit">10000 руб.</span>
+                    <img class="js_limit_btn limit_btn" src="resourses/limit_btn.png" alt="смена лимита">
+                </p>
+                <p class="expenses_sum2">Всего: <span class="js_expenses_sum expenses_sum">0 руб.</span></p>
+                <p class="expenses_status2">Статус: <span class="js_expenses_status expenses_status"></span></p>
+                <button class="js_reset_button reset_button">Сбросить расходы</button>
+            </div>
+            <div class="col">
+                <h2>История</h2>
+                <div class="js_spending_list spending_list"></div>
+            </div>
+        </div>
+
+        <div class="popup js_popup">
+            <div class="popup_content js_popup_content">
+                <p class="popup_title">Новый лимит</p>
+                <input class="popup_input_limit js_popup_input_limit" type="number" placeholder="руб.">
+                <button class="popup_btn_limit js_popup_btn_limit">Задать лимит</button>
+                <div class="popup_btn_closelimit js_popup_btn_closelimit"></div>
+            </div>
+        </div>
+
+    </main>
+    
+    <script src="index.js"></script>
+</body>
+</html>

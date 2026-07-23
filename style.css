@@ -1,0 +1,224 @@
+body {
+    font-family: 'Inter', sans-serif, Arial;
+    max-width: 1034px;
+    background-color: #FFF;
+    margin: 0 auto;
+}
+
+main {
+    padding: 70px 20px;
+}
+
+h1 {
+    margin-bottom: 40px;
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+h2, p {
+    width: 500px;
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+h2 {
+    margin-bottom: 21px;
+}
+
+ol {
+    list-style: decimal;
+    list-style-position: inside;
+}
+
+.expenses_input,
+.category_input {
+    margin-bottom: 50px;
+    padding-left: 20px;
+    width: 495px;
+    height: 55px;
+    border: 1px solid #000;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    box-sizing: border-box;
+}
+
+.expenses_button,
+.reset_button {
+    margin-left: 26px;
+    width: 370px;
+    height: 60px;
+    background-color: #0094FF;
+    border: none;
+    color: #FFF;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.reset_button {
+    margin-top: 100px;
+    margin-left: 0px;
+    width: 495px;
+    background-color: #F00;
+}
+
+.expenses_button:hover,
+.reset_button:hover,
+.popup_btn_limit:hover,
+.popup_btn_closelimit:hover {
+    opacity: 0.5;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    gap: 34px;
+}
+
+.col {
+    width: 500px;
+}
+
+.limit {
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.limit2 {
+    margin-bottom: 13px;
+}
+
+.limit_btn {
+    margin-left: 12px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+}
+
+.expenses_sum {
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.expenses_sum2 {
+    margin-bottom: 35px;
+}
+
+.expenses_status {
+    color: green;
+    font-weight: 400;
+}
+
+.status_red {
+    color: red;
+}
+
+.spending_list {
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* display: none; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 20px; */
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    /* transition: all 0.2s ease; */
+}
+
+.popup_open {
+    /* display: flex; */
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup_content {
+    position: relative;
+    box-sizing: border-box;
+    /* text-align: center; */
+    border-radius: 10px;
+    width: 991px;
+    height: 525px;
+    /* width: 777px; */
+    /* max-height: 100%; */
+    overflow-y: auto;
+    padding: 50px 50px 50px 60px;
+    background-color: #FFF;
+    z-index: 1000;
+}
+
+.popup_title {
+    margin-bottom: 150px;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.popup_input_limit {
+    padding-left: 20px;
+    width: 484px;
+    height: 55px;
+    border: 1px solid #000;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #000;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    box-sizing: border-box;
+}
+
+.popup_btn_limit {
+    margin-left: 26px;
+    width: 360px;
+    height: 60px;
+    background-color: #0094FF;
+    border: none;
+    color: #FFF;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.popup_btn_closelimit {
+    position: absolute;
+    right: 32px;
+    top: 32px;
+    width: 50px;
+    height: 50px;
+    background-image: url('resourses/ic-close.png');
+    cursor: pointer;
+}
